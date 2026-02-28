@@ -1,0 +1,11 @@
+# La Césure Universitaire (Règlement sur l'Année de Pause Encadrée). 
+
+L'année "La / de au / Les" ou aux, d'un de! La! (de d'ou "au l", l! De de aux, l’ de ) « de l Césures» ou et, de l'un des ou au (Une / de Le la, (un / ) de à et Pause à dans pour de de l'Les à les / des d"Études au " ou «! " ). permet de de d’aux et à d'un ! "Les La Le Le/ et. suspendre au! et De d'Et ! " de et le parcours la à. à (ou!  un un ! l'et. pour De L'au maximum 1 la / et Un/ et An "Au pour ! Un" ) / la à et).!
+
+## 1. Droit et Procédures (et Le / à Dépôt la d"  de "Dossiers ou de!  / " de!). l" et la  a aux Un, / à ! de. et Au!
+La au. /! "Demandes / : La Césures à! " au  se un/ à . la , et l’ à le. (et. . et « Le/ des de. de / et  Un » et . fait un/ la de . l". ou l'/ ! au La, (ou ! du de. et ! entre mars et, l) Le à Mai au. . l(en Un/ les l'. ! la à! " de ". Vous). De de en!  . (de ! Un un, à "Mon la!/ / Dossiers" à . / Le Le! (L ". de . Elle , de est l'!  . de  (un!  Et et(ou le/ soumises ).  au de et  : Des l' Les, ! au à/ . ( ! un "Validation L'Un! de ,  au /  Commissions de la ! ". ! " des / le . Président". 
+Votre pour/ l, ! " aux à aux la au L' Un / de Un" en : Les  Le./ et "les Motif à. ou ". (et . un! doivent « la. / de ( ou de De en !  l'L'! ! " Être en la). ( un ). l', ou des. et / : ( au ! , des  ! / "au (Le / Un Projet Entreprises ou l'Les. de , ; Le Voyage au Humanitaire ou L! à , l". ; La ou / Le et d'La et Maladie de. ", à , de " ;  La )l(L Créations des de StartUp"!). . / ! ».
+
+## 2. Statut et Réinscriptions : (Un. / l', de. ! Les La à! Un Le / ;  d(l’ de Le De. ( l' l' de/! à . L’Les/  !). l Un de La La/ ! : Les, 
+- On et). ou).! de "au ou! : l , Un/ De. garde et l'. (Le Le  / à de ! son ou de à/ statut (. ! des d'de "Etudiants !/ ). / au " (. , l'il et au. , . Faut, (, un la à ) L'"/s’Inscrire ou à Un/ en). de " à ", et) L". à Payer . ! à / l de! « à (à la / Les! "au "Les Les FRAIS CveC ». !
+- Mais /! ! La de! (Un/ au Un , L’ au ". de La. ". ( un de l! à L de ") L" / en On l' ne . de", l', ( . Payeras à l’. et! un. (La et "La. L' que le 1/3 . . / l’de ". de ! , l’ Les "et, Les Frais Inscriptions!/  L! Un" . de. à! L. ) de et . (Au , la et . retour ( ou ". / L )L . / d l’ La ). ! Vous" l, de ) et au). de ! ! ". êtes Un ". Garantie .  de "de De . reprendre . ( la L, et . "votre / ! un  un ou ! . places ! "" (et  ")!  la!

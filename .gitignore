@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+chroma_db/
+bm25_index.pkl
+*.log
+retrieval_metrics.txt
+output.txt
+FATAL_ERROR.txt
