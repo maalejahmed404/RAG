@@ -4,7 +4,7 @@ Un système hybride surpuissant de **Retrieval-Augmented Generation (RAG)** pour
 
 ---
 
-## 🏗️ Architecture Schema (State of the Art)
+## 🏗️ Architecture Schema 
 
 ```mermaid
 graph TD;
@@ -21,18 +21,6 @@ graph TD;
     F -->|Top 5 Chunks Filtrés| G[Llama 3.3 : Generator]
     G -->|Prompt Expert + Guardrails anti-hallucination| H[📝 Réponse Officielle + Modèle d'Email généré si besoin]
 ```
-
----
-
-## 🧠 Les Techniques Avancées Implémentées (Pour viser 100% de Précision)
-
-La majorité des RAG basiques plafonnent autour de 60-70% sur des sujets complexes administratifs. Nous avons poussé le curseur :
-
-1. **Semantic Chunking adaptatif (`MarkdownHeaderTextSplitter`)** : La phase d'ingestion coupe intelligemment le texte selon les `# Titres` Markdown. Un chunk n'est pas coupé en plein milieu d'une phrase.
-2. **Multi-Query Expansion (Multi-Hop) :** Au lieu d'utiliser la requête naïve souvent mal écrite de l'étudiant, Llama 3 génère silencieusement 3 variantes expertes pour chercher dans la base (une sémantique, une pour les sigles, une catégorielle).
-3. **Recherche Hybride (Sparse + Dense) par RRF** : Utilisation conjointe d'EnsembleRetriever entre BM25 (Parfait pour les identifiants comme *CROUS, PSTAGE, VAE*) et ChromaDB (Parfait pour capturer le sens global).
-4. **Agentic Router & Guardrails** : Avant même de chercher, la requête est analysée. L'Agent refuse le hors-sujet. Ensuite, le système est contraint via un "Chain-of-Notes" en JSON de vérifier ses propres sources (Output Parser). Mieux encore, il détecte s'il doit proposer un Modèle d'e-mail standard.
-5. **Privacy par Isolation :** L'étudiant ne discute jamais hors contexte, garantissant l'alignement strict avec l'administration.
 
 ---
 
