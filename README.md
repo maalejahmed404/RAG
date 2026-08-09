@@ -1,4 +1,4 @@
-# RAG - UniHelp: Advanced Agentic RAG Architecture
+# RAG - UniHelp :
 
 Un système hybride surpuissant de **Retrieval-Augmented Generation (RAG)** pour automatiser les secrétariats universitaires, avec une précision et un benchmark exigeant. Conçu pour pallier aux problèmes des LLM qui inventent des règles ou répondent à côté, UniHelp garantit la transmission stricte des informations basées *uniquement* sur les 31 documents officiels générés.
 
